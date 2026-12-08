@@ -3,7 +3,6 @@ function FindProxyForURL (url, host) {
   if ([
        'xfel.eu'
       ,'www.xfel.eu'
-      ,'in.xfel.eu'
       ,'docs.xfel.eu'
       ,'git.xfel.eu'
       ,'lists.xfel.eu'
