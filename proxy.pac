@@ -31,6 +31,14 @@ function FindProxyForURL (url, host) {
      ].indexOf(host) >= 0) {
     return 'DIRECT';
   }
+  // Calibration data is currently restricted
+  if (/(in\.xfel\.eu)$/.test(host)) {
+    if (/calibration|test_calibration/.test(url)) {
+      return 'SOCKS localhost:22222';
+    } else {
+      return 'DIRECT';
+    }
+  }
   // Gitlab pages are also publicly accessible
   if (/(\.pages\.xfel\.eu)$/.test(host)) {
     return 'DIRECT';
