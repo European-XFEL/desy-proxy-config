@@ -36,7 +36,8 @@ function FindProxyForURL (url, host) {
     if (/calibration/.test(url.pathname)) {
       return 'SOCKS localhost:22222';
     } else {
-      return 'DIRECT';
+      // return 'DIRECT';
+      return 'SOCKS localhost:22222';
     }
   }
   // Gitlab pages are also publicly accessible
