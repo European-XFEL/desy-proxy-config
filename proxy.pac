@@ -33,7 +33,7 @@ function FindProxyForURL (url, host) {
   }
   // Calibration data is currently restricted
   if (/(in\.xfel\.eu)$/.test(host)) {
-    if (/calibration|test_calibration/.test(url)) {
+    if (/\/calibration|\/test_calibration/.test(url.pathname)) {
       return 'SOCKS localhost:22222';
     } else {
       return 'DIRECT';
