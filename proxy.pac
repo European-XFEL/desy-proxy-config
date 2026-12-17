@@ -19,7 +19,6 @@ function FindProxyForURL (url, host) {
       ,'keycloak.desy.de'
       ,'max-display.desy.de'
       ,'max-exfl-display.desy.de'
-      ,'max-jhub.desy.de'
       ,'bastion.desy.de'
       ,'gitlab.desy.de'
       ,'notes.desy.de'
