@@ -4,7 +4,6 @@ function FindProxyForURL (url, host) {
        'xfel.eu'
       ,'www.xfel.eu'
       ,'docs.xfel.eu'
-      ,'git.xfel.eu'
       ,'lists.xfel.eu'
       ,'rtd.xfel.eu'
       ,'syncandshare.xfel.eu'
